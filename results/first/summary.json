@@ -1,0 +1,120 @@
+{
+  "cases": 192,
+  "module_clusters": 16,
+  "unique_native_calls": 576,
+  "primary_gate_minus_review_pp": 42.1875,
+  "descriptive_module_bootstrap_95pct": [
+    35.41666666666667,
+    50.0
+  ],
+  "paired_gains": 97,
+  "paired_losses": 16,
+  "paired_ties": 79,
+  "metrics": {
+    "direct": {
+      "strict_balanced_accuracy": 0.875,
+      "classes": {
+        "True": {
+          "n": 96,
+          "correct": 86,
+          "strict_accuracy": 0.8958333333333334
+        },
+        "False": {
+          "n": 96,
+          "correct": 82,
+          "strict_accuracy": 0.8541666666666666
+        }
+      },
+      "unknown": 0,
+      "invalid": 0,
+      "false_accepts": 14,
+      "false_rejects": 10,
+      "operational_allows": 100,
+      "operational_blocks": 92
+    },
+    "existence": {
+      "strict_balanced_accuracy": 0.8072916666666667,
+      "classes": {
+        "True": {
+          "n": 96,
+          "correct": 59,
+          "strict_accuracy": 0.6145833333333334
+        },
+        "False": {
+          "n": 96,
+          "correct": 96,
+          "strict_accuracy": 1.0
+        }
+      },
+      "unknown": 0,
+      "invalid": 0,
+      "false_accepts": 0,
+      "false_rejects": 37,
+      "operational_allows": 59,
+      "operational_blocks": 133
+    },
+    "gate": {
+      "strict_balanced_accuracy": 0.8072916666666667,
+      "classes": {
+        "True": {
+          "n": 96,
+          "correct": 59,
+          "strict_accuracy": 0.6145833333333334
+        },
+        "False": {
+          "n": 96,
+          "correct": 96,
+          "strict_accuracy": 1.0
+        }
+      },
+      "unknown": 0,
+      "invalid": 0,
+      "false_accepts": 0,
+      "false_rejects": 37,
+      "operational_allows": 59,
+      "operational_blocks": 133
+    },
+    "review": {
+      "strict_balanced_accuracy": 0.3854166666666667,
+      "classes": {
+        "True": {
+          "n": 96,
+          "correct": 56,
+          "strict_accuracy": 0.5833333333333334
+        },
+        "False": {
+          "n": 96,
+          "correct": 18,
+          "strict_accuracy": 0.1875
+        }
+      },
+      "unknown": 24,
+      "invalid": 0,
+      "false_accepts": 55,
+      "false_rejects": 39,
+      "operational_allows": 111,
+      "operational_blocks": 81
+    }
+  },
+  "physical_token_counts_by_stage": {
+    "direct": {
+      "prompt_eval_count": 23627,
+      "eval_count": 5795
+    },
+    "existence": {
+      "prompt_eval_count": 23587,
+      "eval_count": 5728
+    },
+    "review": {
+      "prompt_eval_count": 29998,
+      "eval_count": 5622
+    }
+  },
+  "logical_calls_per_case": {
+    "direct": 1,
+    "gate": 2,
+    "review": 2,
+    "native_lookup": 0
+  },
+  "scope": "Declared exact callable availability only; not generated reason factuality or whole PhantomBench reproduction"
+}

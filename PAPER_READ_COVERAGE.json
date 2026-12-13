@@ -1,0 +1,41 @@
+{
+  "paper": "PhantomBench: Benchmarking the Non-existential Threat of Language Models",
+  "version": "arXiv2606.11105v3,3December2026",
+  "pages": 22,
+  "physical_layout_lines": 1433,
+  "read_intervals": [
+    [
+      1,
+      220
+    ],
+    [
+      221,
+      460
+    ],
+    [
+      461,
+      700
+    ],
+    [
+      701,
+      940
+    ],
+    [
+      941,
+      1180
+    ],
+    [
+      1181,
+      1433
+    ]
+  ],
+  "unread_intervals": [],
+  "full_read_complete": true,
+  "coverage": "All main sections1\u20139,references,appendicesA\u2013R,Tables1\u201317,Figure1\u20137captions and all displayed prompt templates",
+  "visual_pages": [
+    17
+  ],
+  "visual_limits": "Figure6 judge prompt visually checked onpage17; all other figure pixels not comprehensively audited",
+  "artifact_code_acquired": false,
+  "experiment": "No protocol,cohort or scoring selected"
+}

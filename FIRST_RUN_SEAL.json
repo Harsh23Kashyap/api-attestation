@@ -1,0 +1,8 @@
+{
+  "results/first/summary.json": "ba010b93c84d40525a7d728efd947f49764505f9cf63a34a506e09158ac20cd5",
+  "results/first/recovery-01-environment.json": "b5ba7ada3d5515bce0d00e934016f22467a6babd4ae9aaf838bd1d206ede46f0",
+  "results/first/independent-check.json": "fa77fed51ef86765310bee23ab23dc3209c7ab1f4c0ac019edd9ecac299d9564",
+  "results/first/COMPLETE.json": "104966a323743a4a1fc3279a0ca2bb65cca33bbb45aa153ca169cfb27c0a1121",
+  "results/first/calls.jsonl": "490ed4a32af01204ff57f6ec80ed98de74503098099be2fdf0b3a757e950ef81",
+  "results/first/environment.json": "052a24ccafe106fb37b567ceec00d3594f0bccd6e112e45ae2544421efaad4e9"
+}

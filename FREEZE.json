@@ -1,0 +1,20 @@
+{
+  "status": "before cohort inference",
+  "cohort_protocol_commit": "22eca27",
+  "runner_checker_commit": "45e3c40",
+  "durable_call_logging_commit": "5ca18d2",
+  "python": "3.12.12",
+  "model_digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+  "sha256": {
+    "PROTOCOL.md": "6dd0c0fea7dba71819aa7f659cc5dae7662bd38c94cd735005ea05a5e723c15a",
+    "inputs/cohort.json": "f8af3d9c1ed3becd94727b454b3b33b9f85baaeaaa7175e6ab7dc25106bee5db",
+    "NATIVE_MODEL.json": "323191d18fdc9a8ec6ba47fa7d28f69a63686787c059c344d3c82ea6dac298ce",
+    "analysis/prepare_inputs.py": "9699c88ff282dfdeab00f9563047d995a20ba6654ed2feda0dc97e4b4bb2eeba",
+    "analysis/prompts.py": "4252a28386756f72c9b40d56c1647c2b2d66a6383232338ef1c126ad1fce552d",
+    "analysis/run_study.py": "bba20c943363e5445bd2ef2b1718b03cd34bb58d6f381a946128ff48392f58d5",
+    "analysis/check_study.py": "8da53d7c3d4a40b64c5c7d5177c430b782472164a4e61e47a0f5ea21722ff54d",
+    "analysis/summarize.py": "03a0baaafc04d9edb73d0ebdbf3b4ad7a440ba8ae708da0484696bbe9fee126c",
+    "analysis/preflight.py": "cd0b5c240246824d20df4674f741f1358a7f455be99675a9314646bd525105bb"
+  },
+  "separate_preflight": "qa/native-preflight.json"
+}

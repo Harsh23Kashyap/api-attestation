@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>API Attestation — check the name before you call it</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#catalogue">Skip to native catalogue</a>
+    <header>
+      <a href="#">API Attestation</a>
+      <nav aria-label="Primary">
+        <a href="#catalogue">Check a name</a
+        ><a href="#experiment">Model study</a
+        ><a href="#method">Method &amp; sources</a>
+      </nav>
+    </header>
+    <main id="ui-content">
+      <section class="opening">
+        <p>Versioned evidence for an easy mistake</p>
+        <h1>Check the name<br />before you call it.</h1>
+        <p class="lede">
+          A plausible API name can still be missing from the module you intend
+          to use. This desk checks exact names against a frozen CPython
+          catalogue and compares how a model handles those same names.
+        </p>
+        <p id="finding" role="status">
+          The registered model study is collecting. No model finding is claimed
+          yet.
+        </p>
+        <a class="primary" href="#catalogue">Check a callable name</a>
+      </section>
+      <section id="catalogue" tabindex="-1" aria-labelledby="catalogue-heading">
+        <div class="section-top">
+          <div>
+            <h2 id="catalogue-heading">Native catalogue</h2>
+            <p>16 modules · CPython 3.12.12 · exact, case-sensitive names</p>
+          </div>
+          <p class="small">
+            This lookup uses saved native evidence.<br />It makes no model
+            calls.
+          </p>
+        </div>
+        <form id="lookup-form">
+          <label for="api-name">Module and callable name</label>
+          <div class="search-line">
+            <input
+              id="api-name"
+              type="text"
+              value="math.acosh"
+              spellcheck="false"
+              autocomplete="off"
+            /><button type="submit">Check exact name</button>
+          </div>
+        </form>
+        <p id="lookup-status" role="status">Loading the frozen catalogue…</p>
+        <div id="lookup-evidence" hidden>
+          <h3 id="lookup-title"></h3>
+          <p id="lookup-detail"></p>
+          <div id="nearby"></div>
+        </div>
+        <div
+          id="modules"
+          role="group"
+          aria-label="Native module namespaces"
+        ></div>
+        <details>
+          <summary>What this check can establish</summary>
+          <p>
+            The catalogue lists public callable attributes found by native
+            inspection in the specified interpreter. A name not listed as
+            callable might still be an attribute with another type, a private
+            name, or an API in another version. It does not prove that the
+            concept is globally nonexistent. No proposed function is executed.
+            Here, public means a callable attribute whose name does not start
+            with an underscore. Imported helpers are included; eight selected
+            real names are outside their modules’ declared __all__ exports. Name
+            presence does not promise a documented or stable API.
+          </p>
+        </details>
+      </section>
+      <section id="experiment" aria-labelledby="experiment-heading">
+        <div class="section-top">
+          <div>
+            <h2 id="experiment-heading">Does checking existence first help?</h2>
+            <p>
+              192 names: 96 real callable names and 96 blended names absent from
+              their specified module.
+            </p>
+          </div>
+        </div>
+        <div id="aggregate"></div>
+        <p id="study-status" role="status"></p>
+        <button id="retry" hidden>Retry evidence</button>
+        <div class="review-desk">
+          <div
+            class="case-navigation"
+            role="group"
+            aria-label="Study case selection"
+          >
+            <label for="module-filter">Module</label
+            ><select id="module-filter">
+              <option value="all">All modules</option></select
+            ><label for="case-filter">Inspect</label
+            ><select id="case-filter">
+              <option value="all">All cases</option>
+              <option value="real">Real callable names</option>
+              <option value="absent">Blended absent names</option>
+              <option value="different">Gate and review disagree</option>
+            </select>
+            <div id="cases"></div>
+            <p id="case-count" class="small"></p>
+          </div>
+          <article id="selected" aria-labelledby="case-title">
+            <h3 id="case-title">Select a saved case</h3>
+            <p id="native-truth"></p>
+            <div id="policy-controls" role="group" aria-label="Decision policy">
+              <button data-policy="direct">Direct</button
+              ><button data-policy="existence">Existence only</button
+              ><button data-policy="gate">Existence gate</button
+              ><button data-policy="review">Self-review</button>
+            </div>
+            <p id="decision" role="status"></p>
+            <div id="trace"></div>
+            <div class="actions">
+              <button id="play" disabled>Replay saved calls</button
+              ><button id="next" disabled>Next call</button
+              ><button id="reset">Reset trace</button>
+            </div>
+            <p id="trace-status"></p>
+            <details>
+              <summary>Raw saved model calls</summary>
+              <pre id="raw"></pre>
+            </details>
+            <div class="actions">
+              <button id="review" disabled>Add review note</button
+              ><button id="export" disabled>Export evidence</button>
+            </div>
+            <p id="export-status" role="status"></p>
+          </article>
+        </div>
+      </section>
+      <section id="method">
+        <h2>The question behind the tool</h2>
+        <p>
+          I read Jung and Gonen’s PhantomBench study, which examines whether
+          models abstain about unattested concepts. This experiment moves that
+          question into a namespace with an executable ground truth: exact
+          callable-name presence in a pinned Python version.
+        </p>
+        <details>
+          <summary>Study design and fair controls</summary>
+          <p>
+            Each case has a direct answer, an explicit existence answer and a
+            self-review of the direct answer. The existence gate uses the
+            existence answer to decide whether to retain the direct answer. Both
+            the gate and self-review use two logical calls per case; shared
+            direct calls reduce physical collection to 576 calls. Token costs
+            are reported separately. The native catalogue is a perfect presence
+            control by definition; always saying no scores 50% on the balanced
+            set.
+          </p>
+          <p>
+            The primary comparison is strict availability accuracy for gate
+            minus self-review. Unknown, invalid and truncated answers count as
+            incorrect in both classes. False accepts and false rejects remain
+            separate. No generated explanation is judged for factuality.
+          </p>
+        </details>
+        <details>
+          <summary>Scope, model and reproduction</summary>
+          <p id="reproduction-detail">
+            Fresh reproduction is still pending; no final model result is
+            projected.
+          </p>
+          <p>
+            Llama 3.1 8B, local Ollama Q4_K_M, temperature 0, fixed seed. This
+            differs from the paper’s backend, quantization and decoding. Names,
+            prompts, checker and protocol were frozen before inference; the full
+            study is repeated unchanged once. Module-level bootstrap intervals
+            describe this authored suite, not every Python ecosystem.
+          </p>
+          <p>
+            PhantomBench’s dataset and pipeline were not found released at
+            acquisition. This is an extension into a bounded API domain, not a
+            reproduction of its original benchmark or hallucination rate. Exact
+            presence does not prove that an API will work for a particular task.
+          </p>
+        </details>
+        <details>
+          <summary>Sources, code and attribution</summary>
+          <p>
+            <a href="https://arxiv.org/abs/2606.11105v3"
+              >PhantomBench — Haeji Jung and Hila Gonen</a
+            >
+            ·
+            <a href="https://www.python.org/downloads/release/python-31212/"
+              >CPython 3.12.12</a
+            >
+            ·
+            <a href="https://github.com/Harsh23Kashyap/api-attestation"
+              >Protocol, code and saved evidence</a
+            >
+          </p>
+          <p>
+            Native signatures and callable inventories derive from CPython; the
+            Python licence is retained with the project. The model study uses
+            Meta Llama 3.1; no model weights or paper figures are bundled.
+            Personal notes stay in this browser until exported.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      Harsh Kashyap ·
+      <a href="https://gonenhila.github.io/">Hila Gonen’s research</a>
+    </footer>
+    <dialog id="ui-editor-modal" aria-labelledby="note-title">
+      <form method="dialog">
+        <h2 id="note-title">Review this case</h2>
+        <p id="note-context"></p>
+        <label for="note">Observation or next check</label
+        ><textarea id="note" maxlength="4000" rows="5"></textarea>
+        <div class="actions">
+          <button value="cancel">Cancel</button
+          ><button id="save" value="save">Save note</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="ui-edit-bar">
+      <button id="text-size">Larger text</button
+      ><button id="theme">Dark view</button>
+    </div>
+  </body>
+</html>

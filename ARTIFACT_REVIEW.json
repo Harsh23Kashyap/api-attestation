@@ -1,0 +1,13 @@
+{
+  "checked": "2026-12-13",
+  "paper_source": "arxiv2606.11105v3",
+  "paper_release_statement": "Pipeline and benchmark will be released upon publication",
+  "live_author_publications": "https://gonenhila.github.io/publications/",
+  "author_code_or_dataset_found": false,
+  "exact_github_search_result": {
+    "url": "https://github.com/nbryans/phantombench",
+    "state": "unrelated code-review synthetic-defect benchmark; not used"
+  },
+  "alternate_study_scope": "Executable callable-presence oracle in pinned CPython modules, with native Llama3.1-8B Q4 model from same family/size as one paper core model; no full benchmark claims",
+  "original_dataset_reproduction": false
+}

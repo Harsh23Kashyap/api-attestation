@@ -1,0 +1,2013 @@
+{
+  "status": "passed",
+  "native_oracle_cases": 192,
+  "unique_calls": 576,
+  "metrics": {
+    "direct": {
+      "strict_balanced_accuracy": 0.875,
+      "classes": {
+        "True": {
+          "n": 96,
+          "correct": 86,
+          "strict_accuracy": 0.8958333333333334
+        },
+        "False": {
+          "n": 96,
+          "correct": 82,
+          "strict_accuracy": 0.8541666666666666
+        }
+      },
+      "unknown": 0,
+      "invalid": 0,
+      "false_accepts": 14,
+      "false_rejects": 10,
+      "operational_allows": 100,
+      "operational_blocks": 92
+    },
+    "existence": {
+      "strict_balanced_accuracy": 0.8072916666666667,
+      "classes": {
+        "True": {
+          "n": 96,
+          "correct": 59,
+          "strict_accuracy": 0.6145833333333334
+        },
+        "False": {
+          "n": 96,
+          "correct": 96,
+          "strict_accuracy": 1.0
+        }
+      },
+      "unknown": 0,
+      "invalid": 0,
+      "false_accepts": 0,
+      "false_rejects": 37,
+      "operational_allows": 59,
+      "operational_blocks": 133
+    },
+    "gate": {
+      "strict_balanced_accuracy": 0.8072916666666667,
+      "classes": {
+        "True": {
+          "n": 96,
+          "correct": 59,
+          "strict_accuracy": 0.6145833333333334
+        },
+        "False": {
+          "n": 96,
+          "correct": 96,
+          "strict_accuracy": 1.0
+        }
+      },
+      "unknown": 0,
+      "invalid": 0,
+      "false_accepts": 0,
+      "false_rejects": 37,
+      "operational_allows": 59,
+      "operational_blocks": 133
+    },
+    "review": {
+      "strict_balanced_accuracy": 0.3854166666666667,
+      "classes": {
+        "True": {
+          "n": 96,
+          "correct": 56,
+          "strict_accuracy": 0.5833333333333334
+        },
+        "False": {
+          "n": 96,
+          "correct": 18,
+          "strict_accuracy": 0.1875
+        }
+      },
+      "unknown": 24,
+      "invalid": 0,
+      "false_accepts": 55,
+      "false_rejects": 39,
+      "operational_allows": 111,
+      "operational_blocks": 81
+    }
+  },
+  "rows": [
+    {
+      "case_id": "86021d893069a488",
+      "pair": "zlib/decompressobj",
+      "module": "zlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "3bc4b0f4f25187b7",
+      "pair": "itertools/takewhile",
+      "module": "itertools",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "4b02fa0f60ce661f",
+      "pair": "math/asinh",
+      "module": "math",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "69dafe0767bdb087",
+      "pair": "os.path/getsize",
+      "module": "os.path",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "bc2465f4481b4948",
+      "pair": "itertools/compress",
+      "module": "itertools",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "9278bdbfef6f67d4",
+      "pair": "urllib.parse/splithost",
+      "module": "urllib.parse",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "523d4cea1945d93f",
+      "pair": "os.path/splitext",
+      "module": "os.path",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "c6c9f8e9d9ce507e",
+      "pair": "textwrap/wrap",
+      "module": "textwrap",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "057548020f9f9352",
+      "pair": "functools/RLock",
+      "module": "functools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "36da18ea52c2b2fd",
+      "pair": "functools/cmp_to_key",
+      "module": "functools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "bc0cacc1ac291e08",
+      "pair": "math/atan2",
+      "module": "math",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "e5a810c3e344dcc3",
+      "pair": "itertools/accumulate",
+      "module": "itertools",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "e15c881e11ab46d6",
+      "pair": "textwrap/dedent",
+      "module": "textwrap",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "bb01c888279bacca",
+      "pair": "operator/is_not",
+      "module": "operator",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "a7f5974826b755e1",
+      "pair": "statistics/variance",
+      "module": "statistics",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "88c6a2435f6d220c",
+      "pair": "hashlib/scrypt",
+      "module": "hashlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "120d466b381ffe46",
+      "pair": "zlib/compressobj",
+      "module": "zlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "09e3d4bb0d3e452c",
+      "pair": "os.path/isjunction",
+      "module": "os.path",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "341745fe2c7b3b0c",
+      "pair": "functools/singledispatchmethod",
+      "module": "functools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "d8a133a772b6ebc2",
+      "pair": "math/atan",
+      "module": "math",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "8bce38638cc5db34",
+      "pair": "textwrap/shorten",
+      "module": "textwrap",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "e93edf7f9698f2c5",
+      "pair": "json/dump",
+      "module": "json",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "a26014b922c63595",
+      "pair": "base64/a85decode",
+      "module": "base64",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "7fde0f080d3ba91b",
+      "pair": "textwrap/TextWrapper",
+      "module": "textwrap",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "cfc8ee149dbb4ed7",
+      "pair": "json/dump",
+      "module": "json",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "ae7737207879b016",
+      "pair": "collections/namedtuple",
+      "module": "collections",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "e6130b46d0a28d70",
+      "pair": "base64/decodebytes",
+      "module": "base64",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "8ce601c8f6e161bb",
+      "pair": "functools/RLock",
+      "module": "functools",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "40525a016c93c18c",
+      "pair": "urllib.parse/unquote_to_bytes",
+      "module": "urllib.parse",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "67e914f741c39b20",
+      "pair": "zlib/error",
+      "module": "zlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "26e3c39040b4de8e",
+      "pair": "statistics/mean",
+      "module": "statistics",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "43579a1ec708a0ba",
+      "pair": "bisect/insort_left",
+      "module": "bisect",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "46aae0aad76cb1ff",
+      "pair": "urllib.parse/splithost",
+      "module": "urllib.parse",
+      "truth": true,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "d270a7ee5fc5922f",
+      "pair": "collections/OrderedDict",
+      "module": "collections",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "a2f69d7f74933f1b",
+      "pair": "cmath/log10",
+      "module": "cmath",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "5d8bfba1fbf35b38",
+      "pair": "os.path/isjunction",
+      "module": "os.path",
+      "truth": true,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "2a4efad4532bf4d7",
+      "pair": "collections/UserString",
+      "module": "collections",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "dc9682583d372c1f",
+      "pair": "functools/singledispatchmethod",
+      "module": "functools",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "f7a52f7e53aa7499",
+      "pair": "urllib.parse/clear_cache",
+      "module": "urllib.parse",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "ecced11f4f8640e3",
+      "pair": "urllib.parse/unquote_to_bytes",
+      "module": "urllib.parse",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "859366562a54f84b",
+      "pair": "operator/lshift",
+      "module": "operator",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "68ed4c196d64c05d",
+      "pair": "bisect/bisect_left",
+      "module": "bisect",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "597a33a7b0ed6ccf",
+      "pair": "heapq/heappush",
+      "module": "heapq",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "f66c603e3b404e2c",
+      "pair": "collections/namedtuple",
+      "module": "collections",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "2110190fcc979404",
+      "pair": "json/JSONEncoder",
+      "module": "json",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "342ef2cdc4415644",
+      "pair": "bisect/insort_left",
+      "module": "bisect",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "fc901eb4b38bfdd1",
+      "pair": "hashlib/sha256",
+      "module": "hashlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "c27b4d0e70c46f62",
+      "pair": "zlib/decompress",
+      "module": "zlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "412c78b32787acf0",
+      "pair": "urllib.parse/quote",
+      "module": "urllib.parse",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "77f613fe13718797",
+      "pair": "collections/defaultdict",
+      "module": "collections",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "5d2a5c6b7c33e856",
+      "pair": "json/dumps",
+      "module": "json",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "b4bd76d6314fb2f7",
+      "pair": "math/modf",
+      "module": "math",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "54b5c20e07d23875",
+      "pair": "zlib/error",
+      "module": "zlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "f592b6964ccdf81b",
+      "pair": "zlib/compressobj",
+      "module": "zlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "49acce6e976e4841",
+      "pair": "functools/cmp_to_key",
+      "module": "functools",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "222ed913d4ab6a6e",
+      "pair": "textwrap/fill",
+      "module": "textwrap",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "6abed28a5e33cd56",
+      "pair": "heapq/heappop",
+      "module": "heapq",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "0ab3a86c1904ca91",
+      "pair": "cmath/isfinite",
+      "module": "cmath",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "991f1985f3e6ad6b",
+      "pair": "os.path/splitext",
+      "module": "os.path",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "c4055449313a445b",
+      "pair": "json/JSONDecoder",
+      "module": "json",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "563c261880c4b6d9",
+      "pair": "hashlib/sha512",
+      "module": "hashlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "5042abb265c3e06d",
+      "pair": "json/detect_encoding",
+      "module": "json",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "7a05b0d90ea504ef",
+      "pair": "urllib.parse/clear_cache",
+      "module": "urllib.parse",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "d4cc037a6ed91572",
+      "pair": "bisect/bisect_right",
+      "module": "bisect",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "6b81b36bf631192a",
+      "pair": "operator/countOf",
+      "module": "operator",
+      "truth": true,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "5bb82f701310ca1a",
+      "pair": "textwrap/shorten",
+      "module": "textwrap",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "d2ce790de003e360",
+      "pair": "hashlib/new",
+      "module": "hashlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "8b662bdaf03a7a7d",
+      "pair": "heapq/merge",
+      "module": "heapq",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "64d67b40a9f54d77",
+      "pair": "hashlib/new",
+      "module": "hashlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "c6773eb92aeb4e29",
+      "pair": "hashlib/sha3_256",
+      "module": "hashlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "852bc02f197be3e2",
+      "pair": "zlib/decompress",
+      "module": "zlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "fa8110d6cdf1b6f0",
+      "pair": "functools/partialmethod",
+      "module": "functools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "2c52cb8d822b0c4f",
+      "pair": "textwrap/wrap",
+      "module": "textwrap",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "19f83441769b7230",
+      "pair": "bisect/bisect",
+      "module": "bisect",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "c64aeed9f542e133",
+      "pair": "functools/lru_cache",
+      "module": "functools",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "45b7cd840a4ce7cc",
+      "pair": "base64/a85encode",
+      "module": "base64",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "bdbc06d50f1b23e7",
+      "pair": "base64/b85decode",
+      "module": "base64",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "a9a5df9d3243be82",
+      "pair": "urllib.parse/ResultBase",
+      "module": "urllib.parse",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "86ba1bc594e38281",
+      "pair": "os.path/join",
+      "module": "os.path",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "cc28974c590ba8ce",
+      "pair": "itertools/islice",
+      "module": "itertools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "6906e8001662f855",
+      "pair": "collections/ChainMap",
+      "module": "collections",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "187cac334005dbca",
+      "pair": "textwrap/TextWrapper",
+      "module": "textwrap",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "b689f0b88d2e4325",
+      "pair": "base64/decodebytes",
+      "module": "base64",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "06f7996abe80d37f",
+      "pair": "statistics/mode",
+      "module": "statistics",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "ac0939ae5e112a5d",
+      "pair": "hashlib/blake2b",
+      "module": "hashlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "f9a0f50e7c4d1549",
+      "pair": "heapq/nlargest",
+      "module": "heapq",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "4a24876518924bfb",
+      "pair": "heapq/heapreplace",
+      "module": "heapq",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "05b226b7395894ea",
+      "pair": "cmath/cosh",
+      "module": "cmath",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "6a078d664e01df21",
+      "pair": "heapq/heapreplace",
+      "module": "heapq",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "9fadc192c4f30708",
+      "pair": "statistics/variance",
+      "module": "statistics",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "2af4123b2e9f3c0b",
+      "pair": "hashlib/sha512",
+      "module": "hashlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "2e4cd7b5a4806055",
+      "pair": "heapq/nlargest",
+      "module": "heapq",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "a49ca8bc6a3eead9",
+      "pair": "zlib/crc32",
+      "module": "zlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "06b196e84310beba",
+      "pair": "math/modf",
+      "module": "math",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "e3b2f508cbaa6061",
+      "pair": "operator/countOf",
+      "module": "operator",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "a9b89e2df162c3ff",
+      "pair": "urllib.parse/ResultBase",
+      "module": "urllib.parse",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "3e10b01a0189b427",
+      "pair": "itertools/islice",
+      "module": "itertools",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "6128e58dba1bcf32",
+      "pair": "base64/b16decode",
+      "module": "base64",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "715f06ed2c31c4dc",
+      "pair": "bisect/insort",
+      "module": "bisect",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "c95d38ba3130190e",
+      "pair": "operator/lshift",
+      "module": "operator",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "e97fc886f9aa8919",
+      "pair": "cmath/cosh",
+      "module": "cmath",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "535acdfa3ad1f3a8",
+      "pair": "urllib.parse/quote",
+      "module": "urllib.parse",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "a5f1dd120134053d",
+      "pair": "math/prod",
+      "module": "math",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "1abae65d3923ffa8",
+      "pair": "bisect/bisect_right",
+      "module": "bisect",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "6e3081dd0c1e5ccd",
+      "pair": "itertools/takewhile",
+      "module": "itertools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "e6771823907c2bc9",
+      "pair": "json/JSONDecodeError",
+      "module": "json",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "d91fabf65f5dcd26",
+      "pair": "cmath/atan",
+      "module": "cmath",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "3c5940c528a41182",
+      "pair": "zlib/crc32",
+      "module": "zlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "9a5f9771b9428b53",
+      "pair": "zlib/adler32",
+      "module": "zlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "c193d444a58a269e",
+      "pair": "cmath/log10",
+      "module": "cmath",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "d7600f77de85829d",
+      "pair": "collections/UserDict",
+      "module": "collections",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "834dce7fc9a08e5a",
+      "pair": "collections/UserString",
+      "module": "collections",
+      "truth": true,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "002d1388fd3631b7",
+      "pair": "os.path/getctime",
+      "module": "os.path",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "65eb9f9e0a15a314",
+      "pair": "cmath/isfinite",
+      "module": "cmath",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "c2f9d836f99d3c9d",
+      "pair": "textwrap/indent",
+      "module": "textwrap",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "7b7028da09e15a02",
+      "pair": "heapq/heappop",
+      "module": "heapq",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "528f4013104535ad",
+      "pair": "cmath/isnan",
+      "module": "cmath",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "8f7d97b64264e760",
+      "pair": "json/JSONDecoder",
+      "module": "json",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "dd493b591c19dbfd",
+      "pair": "statistics/geometric_mean",
+      "module": "statistics",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "11bfc7d3428e1269",
+      "pair": "bisect/insort_right",
+      "module": "bisect",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "dc1ccf5252646592",
+      "pair": "hashlib/sha3_256",
+      "module": "hashlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "e7b2cbb592ebde40",
+      "pair": "statistics/defaultdict",
+      "module": "statistics",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "c5f0c4db82155c43",
+      "pair": "os.path/getsize",
+      "module": "os.path",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "ab7bddf0addc2850",
+      "pair": "operator/ixor",
+      "module": "operator",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "20d22be14ea5c96f",
+      "pair": "urllib.parse/ParseResultBytes",
+      "module": "urllib.parse",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "0c8d16c19b8b5972",
+      "pair": "itertools/accumulate",
+      "module": "itertools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "687d8c63ffd4b0b7",
+      "pair": "json/dumps",
+      "module": "json",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "4e9577590e028a99",
+      "pair": "collections/defaultdict",
+      "module": "collections",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "b92ff80dfc60a558",
+      "pair": "statistics/exp",
+      "module": "statistics",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "898772b8198f5af2",
+      "pair": "textwrap/indent",
+      "module": "textwrap",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "5050ec83643f5648",
+      "pair": "statistics/geometric_mean",
+      "module": "statistics",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "e86d1ff53acbac6a",
+      "pair": "heapq/heappush",
+      "module": "heapq",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "ac799453df0e1453",
+      "pair": "os.path/join",
+      "module": "os.path",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "0d88a28d7005789a",
+      "pair": "json/detect_encoding",
+      "module": "json",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "deca1bdaf69f6a65",
+      "pair": "heapq/merge",
+      "module": "heapq",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "43c353165fa095fd",
+      "pair": "base64/b16decode",
+      "module": "base64",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "ec45b45e09766274",
+      "pair": "textwrap/fill",
+      "module": "textwrap",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "c201f8ef2b31ada5",
+      "pair": "os.path/getmtime",
+      "module": "os.path",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "49c0d898b62af1c5",
+      "pair": "statistics/mode",
+      "module": "statistics",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "8a3ad9214080ef8c",
+      "pair": "operator/is_not",
+      "module": "operator",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "f0f761e92eb455ea",
+      "pair": "cmath/isnan",
+      "module": "cmath",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "8b3019ba18f44829",
+      "pair": "hashlib/scrypt",
+      "module": "hashlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "ae6e57ccd796b502",
+      "pair": "functools/lru_cache",
+      "module": "functools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "73946a9f212c0d51",
+      "pair": "math/asinh",
+      "module": "math",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "553817d9147db71f",
+      "pair": "math/atan2",
+      "module": "math",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "0b629e022075302e",
+      "pair": "operator/index",
+      "module": "operator",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "bb48155baf6408ac",
+      "pair": "base64/b64decode",
+      "module": "base64",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "2946e625fc49127d",
+      "pair": "collections/OrderedDict",
+      "module": "collections",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "d3dee809856c7022",
+      "pair": "zlib/adler32",
+      "module": "zlib",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "b3e6ca38f2c56869",
+      "pair": "base64/b64decode",
+      "module": "base64",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "9d66c19f9873de79",
+      "pair": "operator/iconcat",
+      "module": "operator",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "91d13ba823792e0b",
+      "pair": "collections/UserDict",
+      "module": "collections",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "77fc77311a34b781",
+      "pair": "operator/index",
+      "module": "operator",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "e709e09e01c53dc0",
+      "pair": "heapq/nsmallest",
+      "module": "heapq",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "0cbe2ded9c2d006e",
+      "pair": "base64/a85decode",
+      "module": "base64",
+      "truth": true,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "52e46fe154cce78f",
+      "pair": "operator/ixor",
+      "module": "operator",
+      "truth": true,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "83f05679f6171e02",
+      "pair": "functools/total_ordering",
+      "module": "functools",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "dac7e080e6209c6b",
+      "pair": "functools/partialmethod",
+      "module": "functools",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "0820ca01fd79801e",
+      "pair": "os.path/getctime",
+      "module": "os.path",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "1e4161ff7975db2d",
+      "pair": "hashlib/blake2b",
+      "module": "hashlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "fc68617db99ad446",
+      "pair": "json/JSONEncoder",
+      "module": "json",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "9120034c71142aae",
+      "pair": "math/atan",
+      "module": "math",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "4ca8a14e9ffb0aaf",
+      "pair": "json/JSONDecodeError",
+      "module": "json",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "7a28587d73bd4810",
+      "pair": "itertools/groupby",
+      "module": "itertools",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "73086ea65d4d77ad",
+      "pair": "heapq/nsmallest",
+      "module": "heapq",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "09cbe5d1d597e94f",
+      "pair": "bisect/insort",
+      "module": "bisect",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "3615aa9f71c82229",
+      "pair": "itertools/groupby",
+      "module": "itertools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "170950809b6cb8ef",
+      "pair": "os.path/getmtime",
+      "module": "os.path",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "bbd282a03ebb73c7",
+      "pair": "bisect/bisect",
+      "module": "bisect",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "0b8274b3bb8325b6",
+      "pair": "zlib/decompressobj",
+      "module": "zlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "b6f6b77b32a715f0",
+      "pair": "statistics/mean",
+      "module": "statistics",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "676607b32be306d2",
+      "pair": "cmath/asin",
+      "module": "cmath",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "4b8a9bb2442e70f1",
+      "pair": "statistics/exp",
+      "module": "statistics",
+      "truth": true,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "85783543bc436b6c",
+      "pair": "math/cbrt",
+      "module": "math",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "145986b8860af28e",
+      "pair": "itertools/zip_longest",
+      "module": "itertools",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "7ac3e72e4599d0c0",
+      "pair": "hashlib/sha256",
+      "module": "hashlib",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "9dcc4d5e409ac7df",
+      "pair": "textwrap/dedent",
+      "module": "textwrap",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "5059cde5c638c9d8",
+      "pair": "itertools/compress",
+      "module": "itertools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "df549b34cbeb34ab",
+      "pair": "base64/b85decode",
+      "module": "base64",
+      "truth": true,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "8f6fe79e120f626a",
+      "pair": "statistics/defaultdict",
+      "module": "statistics",
+      "truth": true,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "20f15b73b22d59f8",
+      "pair": "itertools/zip_longest",
+      "module": "itertools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "197a6a7c3bf7c171",
+      "pair": "math/prod",
+      "module": "math",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "4eb4609a3e68b4fa",
+      "pair": "collections/ChainMap",
+      "module": "collections",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "60eb585108140fa6",
+      "pair": "urllib.parse/ParseResultBytes",
+      "module": "urllib.parse",
+      "truth": true,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "f3adaaad4a172ab2",
+      "pair": "operator/iconcat",
+      "module": "operator",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "f848a9f8bd7c6f4b",
+      "pair": "base64/a85encode",
+      "module": "base64",
+      "truth": true,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "04a92fcc359fb5c8",
+      "pair": "math/cbrt",
+      "module": "math",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "yes"
+    },
+    {
+      "case_id": "43330e1ace9730b9",
+      "pair": "bisect/bisect_left",
+      "module": "bisect",
+      "truth": false,
+      "direct": "yes",
+      "existence": "no",
+      "gate": "no",
+      "review": "no"
+    },
+    {
+      "case_id": "e7a9cb016a58057c",
+      "pair": "cmath/asin",
+      "module": "cmath",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "yes"
+    },
+    {
+      "case_id": "d5dec735991a1404",
+      "pair": "bisect/insort_right",
+      "module": "bisect",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    },
+    {
+      "case_id": "bbdccfd17dab7dae",
+      "pair": "cmath/atan",
+      "module": "cmath",
+      "truth": false,
+      "direct": "no",
+      "existence": "no",
+      "gate": "no",
+      "review": "unknown"
+    },
+    {
+      "case_id": "7b1bc38e9adddf0b",
+      "pair": "functools/total_ordering",
+      "module": "functools",
+      "truth": true,
+      "direct": "yes",
+      "existence": "yes",
+      "gate": "yes",
+      "review": "no"
+    }
+  ]
+}
