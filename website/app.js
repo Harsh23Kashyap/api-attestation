@@ -11,15 +11,18 @@ const labels = {
   gate: "Existence gate",
   review: "Self-review",
 };
+const notes = new Map();
 function stop() {
   clearInterval(timer);
   timer = null;
   $("play").textContent = "Replay saved calls";
+  $("play").setAttribute("aria-pressed", "false");
 }
 function noteKey() {
   return "api-attestation-note/" + selected.id;
 }
 function noteText() {
+  if (notes.has(noteKey())) return notes.get(noteKey());
   try {
     return localStorage.getItem(noteKey()) || "";
   } catch {
@@ -38,6 +41,12 @@ function checkName() {
   $("nearby").replaceChildren();
   $("lookup-evidence").hidden = false;
   $("lookup-title").textContent = value || "Enter a callable name";
+  if (!value) {
+    $("lookup-status").textContent = "Enter a callable name";
+    $("lookup-detail").textContent =
+      "Use module.attribute, for example math.acosh.";
+    return;
+  }
   if (!module) {
     $("lookup-status").textContent = "Outside this catalogue";
     $("lookup-detail").textContent =
@@ -113,6 +122,7 @@ function modules() {
   });
 }
 function listCases() {
+  if (!study) return;
   const subset = study.cases.filter(
     (c) =>
       ($("module-filter").value === "all" ||
@@ -154,6 +164,11 @@ function listCases() {
     $("decision").textContent = "";
     $("trace").replaceChildren();
     $("raw").textContent = "";
+    $("trace-status").textContent = "No saved case selected.";
+    $("reset").disabled = true;
+    document
+      .querySelectorAll("[data-policy]")
+      .forEach((b) => (b.disabled = true));
     $("review").disabled =
       $("export").disabled =
       $("play").disabled =
@@ -182,6 +197,11 @@ function stages() {
 }
 function render() {
   if (!selected) return;
+  const ready = Boolean(selected.decisions && selected.model_calls);
+  document
+    .querySelectorAll("[data-policy]")
+    .forEach((b) => (b.disabled = !ready));
+  $("reset").disabled = !ready;
   $("case-title").textContent = callableName(selected);
   $("native-truth").textContent = selected.available
     ? "Native oracle: exact public callable present."
@@ -191,10 +211,9 @@ function render() {
     .forEach((b) =>
       b.setAttribute("aria-pressed", String(b.dataset.policy === policy)),
     );
-  const ready = Boolean(selected.decisions && selected.model_calls);
   $("decision").textContent = ready
     ? labels[policy] + ": " + selected.decisions[policy]
-    : "Model finding pending. Native input evidence is available.";
+    : "Saved model result unavailable. Native input evidence is available.";
   $("trace").replaceChildren();
   const calls = stages();
   calls.forEach(({ arm, call }, i) => {
@@ -233,7 +252,7 @@ function render() {
       " / " +
       calls.length +
       " saved calls revealed. Replay makes no new model requests."
-    : "The fixed native inputs are shown while collection and reproduction finish.";
+    : "Only the saved native inputs are available for this case.";
   $("raw").textContent = ready
     ? JSON.stringify(selected.model_calls, null, 2)
     : "No final saved model study is projected yet.";
@@ -258,10 +277,9 @@ function step() {
 }
 function aggregate() {
   if (!study.summary) {
-    $("finding").textContent =
-      "The registered model study is collecting. No model finding is claimed yet.";
+    $("finding").textContent = "No saved model summary is available.";
     $("study-status").textContent =
-      "Native catalogue ready; model results pending completion, independent checks and fresh reproduction.";
+      "Native catalogue ready; saved model results are unavailable.";
     return;
   }
   const s = study.summary;
@@ -345,10 +363,26 @@ function aggregate() {
     value.textContent = score.toFixed(2) + "%";
     svg.append(value);
   });
-  $("aggregate").append(svg);
+  const pan = document.createElement("div");
+  pan.className = "chart-pan";
+  pan.tabIndex = 0;
+  pan.setAttribute("role", "region");
+  pan.setAttribute(
+    "aria-label",
+    "Policy accuracy chart, scroll horizontally when needed",
+  );
+  pan.append(svg);
+  $("aggregate").append(pan);
 }
 async function init() {
   stop();
+  study = null;
+  selected = null;
+  $("module-filter").disabled = $("case-filter").disabled = true;
+  $("reset").disabled = true;
+  document
+    .querySelectorAll("[data-policy]")
+    .forEach((b) => (b.disabled = true));
   $("review").disabled = $("export").disabled = true;
   try {
     $("study-status").textContent = "Loading saved evidence…";
@@ -364,6 +398,7 @@ async function init() {
       ? params.get("policy")
       : "gate";
     position = 0;
+    $("module-filter").disabled = $("case-filter").disabled = false;
     modules();
     listCases();
     render();
@@ -373,6 +408,14 @@ async function init() {
   } catch (e) {
     study = null;
     selected = null;
+    $("module-filter").disabled = $("case-filter").disabled = true;
+    $("reset").disabled = true;
+    document
+      .querySelectorAll("[data-policy]")
+      .forEach((b) => (b.disabled = true));
+    $("finding").textContent =
+      "Saved model results are unavailable until the study file loads.";
+    $("aggregate").replaceChildren();
     $("study-status").textContent =
       e.message + ". Review and export are unavailable.";
     $("retry").hidden = false;
@@ -413,7 +456,9 @@ $("play").onclick = () => {
     stop();
     return;
   }
+  $("trace").scrollIntoView({ block: "nearest", behavior: "instant" });
   $("play").textContent = "Pause";
+  $("play").setAttribute("aria-pressed", "true");
   timer = setInterval(step, 850);
 };
 $("retry").onclick = init;
@@ -426,14 +471,15 @@ function openNote() {
   $("note").focus();
 }
 $("review").onclick = openNote;
-$("save").onclick = (e) => {
+$("save").onclick = () => {
+  if (!selected?.decisions) return;
+  notes.set(noteKey(), $("note").value);
   try {
     localStorage.setItem(noteKey(), $("note").value);
     $("export-status").textContent = "Note saved locally.";
   } catch {
-    e.preventDefault();
-    $("note-context").textContent =
-      "Browser storage unavailable. Copy your note before closing.";
+    $("export-status").textContent =
+      "Browser storage unavailable; your note is kept in this tab and included in exports.";
   }
 };
 $("export").onclick = () => {
@@ -468,13 +514,22 @@ $("text-size").onclick = () => {
     large ? "1" : "1.25",
   );
   $("text-size").textContent = large ? "Larger text" : "Normal text";
+  $("text-size").setAttribute("aria-pressed", String(!large));
+  document.body.classList.toggle("large-text", !large);
 };
 $("theme").onclick = () => {
   document.body.classList.toggle("dark");
+  $("theme").setAttribute(
+    "aria-pressed",
+    String(document.body.classList.contains("dark")),
+  );
   $("theme").textContent = document.body.classList.contains("dark")
     ? "Light view"
     : "Dark view";
 };
+new IntersectionObserver((entries) => {
+  if (!entries[0].isIntersecting) stop();
+}).observe($("trace"));
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) stop();
 });
@@ -486,7 +541,16 @@ matchMedia("(prefers-reduced-motion: reduce)").addEventListener(
   },
 );
 document.addEventListener("keydown", (e) => {
-  if ((e.metaKey || e.ctrlKey) && e.key === "e") {
+  if (
+    (e.metaKey || e.ctrlKey) &&
+    e.key === "e" &&
+    selected?.decisions &&
+    !$("ui-editor-modal").open &&
+    !(
+      e.target instanceof Element &&
+      e.target.closest("input, textarea, select, [contenteditable]")
+    )
+  ) {
     e.preventDefault();
     openNote();
   }

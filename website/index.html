@@ -6,16 +6,24 @@
     <title>API Attestation — check the name before you call it</title>
     <link rel="stylesheet" href="style.css" />
     <script defer src="app.js"></script>
-  <style id="study-focus-visibility">
-@layer study-focus-visibility {
-  :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
-    outline: 2px solid #ffffff !important;
-    outline-offset: 2px !important;
-    box-shadow: 0 0 0 4px #24342d !important;
-  }
-}
-</style>
-</head>
+    <style id="study-focus-visibility">
+      @layer study-focus-visibility {
+        :where(
+            a,
+            button,
+            input,
+            select,
+            textarea,
+            summary,
+            [tabindex]
+          ):focus-visible {
+          outline: 2px solid #ffffff !important;
+          outline-offset: 2px !important;
+          box-shadow: 0 0 0 4px #24342d !important;
+        }
+      }
+    </style>
+  </head>
   <body>
     <a class="skip" href="#catalogue">Skip to native catalogue</a>
     <header>
@@ -35,10 +43,7 @@
           to use. This desk checks exact names against a frozen CPython
           catalogue and compares how a model handles those same names.
         </p>
-        <p id="finding" role="status">
-          The registered model study is collecting. No model finding is claimed
-          yet.
-        </p>
+        <p id="finding" role="status">Loading the saved study results…</p>
         <a class="primary" href="#catalogue">Check a callable name</a>
       </section>
       <section id="catalogue" tabindex="-1" aria-labelledby="catalogue-heading">
@@ -110,10 +115,10 @@
             aria-label="Study case selection"
           >
             <label for="module-filter">Module</label
-            ><select id="module-filter">
+            ><select id="module-filter" disabled>
               <option value="all">All modules</option></select
             ><label for="case-filter">Inspect</label
-            ><select id="case-filter">
+            ><select id="case-filter" disabled>
               <option value="all">All cases</option>
               <option value="real">Real callable names</option>
               <option value="absent">Blended absent names</option>
@@ -126,22 +131,28 @@
             <h3 id="case-title">Select a saved case</h3>
             <p id="native-truth"></p>
             <div id="policy-controls" role="group" aria-label="Decision policy">
-              <button data-policy="direct">Direct</button
-              ><button data-policy="existence">Existence only</button
-              ><button data-policy="gate">Existence gate</button
-              ><button data-policy="review">Self-review</button>
+              <button disabled data-policy="direct">Direct</button
+              ><button disabled data-policy="existence">Existence only</button
+              ><button disabled data-policy="gate">Existence gate</button
+              ><button disabled data-policy="review">Self-review</button>
             </div>
             <p id="decision" role="status"></p>
             <div id="trace"></div>
             <div class="actions">
-              <button id="play" disabled>Replay saved calls</button
+              <button id="play" aria-pressed="false" disabled>
+                Replay saved calls</button
               ><button id="next" disabled>Next call</button
-              ><button id="reset">Reset trace</button>
+              ><button id="reset" disabled>Reset trace</button>
             </div>
             <p id="trace-status"></p>
             <details>
               <summary>Raw saved model calls</summary>
-              <pre id="raw"></pre>
+              <pre
+                id="raw"
+                tabindex="0"
+                role="region"
+                aria-label="Raw saved model calls"
+              ></pre>
             </details>
             <div class="actions">
               <button id="review" disabled>Add review note</button
@@ -180,10 +191,7 @@
         </details>
         <details>
           <summary>Scope, model and reproduction</summary>
-          <p id="reproduction-detail">
-            Fresh reproduction is still pending; no final model result is
-            projected.
-          </p>
+          <p id="reproduction-detail">Loading the saved reproduction record…</p>
           <p>
             Llama 3.1 8B, local Ollama Q4_K_M, temperature 0, fixed seed. This
             differs from the paper’s backend, quantization and decoding. Names,
@@ -239,8 +247,8 @@
       </form>
     </dialog>
     <div id="ui-edit-bar">
-      <button id="text-size">Larger text</button
-      ><button id="theme">Dark view</button>
+      <button id="text-size" aria-pressed="false">Larger text</button
+      ><button id="theme" aria-pressed="false">Dark view</button>
     </div>
   </body>
 </html>

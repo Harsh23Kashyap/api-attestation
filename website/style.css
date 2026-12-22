@@ -17,7 +17,7 @@ body {
   background: var(--canvas);
   color: var(--ink);
   font:
-    calc(16px * var(--font-scale))/1.6 Verdana,
+    calc(16px * var(--font-scale)) / 1.6 Verdana,
     sans-serif;
 }
 a {
@@ -103,7 +103,7 @@ footer {
 }
 h1 {
   font:
-    700 calc(64px * var(--font-scale))/1.08 Verdana,
+    700 calc(64px * var(--font-scale)) / 1.08 Verdana,
     sans-serif;
   letter-spacing: -0.035em;
   margin: 16px 0 24px;
@@ -213,7 +213,7 @@ label {
 #modules small {
   display: block;
   font:
-    calc(13px * var(--font-scale))/1.5 Verdana,
+    calc(13px * var(--font-scale)) / 1.5 Verdana,
     sans-serif;
   color: var(--muted);
 }
@@ -263,7 +263,7 @@ select {
 #cases small {
   display: block;
   font:
-    calc(13px * var(--font-scale))/1.5 Verdana,
+    calc(13px * var(--font-scale)) / 1.5 Verdana,
     sans-serif;
 }
 #selected {
@@ -523,4 +523,23 @@ textarea {
   footer {
     padding-bottom: 16px;
   }
+}
+
+.chart-pan {
+  overflow: auto;
+  min-width: 0;
+}
+#aggregate svg {
+  min-width: 700px;
+}
+.large-text #aggregate svg {
+  min-width: 875px;
+  max-width: 1000px;
+  max-height: 450px;
+}
+.dark #aggregate svg {
+  color: #293747;
+}
+.call-step .reason {
+  overflow-wrap: anywhere;
 }
