@@ -138,7 +138,7 @@ function listCases() {
   subset.forEach((c) => {
     const b = document.createElement("button");
     b.textContent = c.attribute;
-    b.setAttribute("aria-label", callableName(c));
+    b.dataset.case = c.id;
     b.setAttribute("aria-pressed", String(selected === c));
     const s = document.createElement("small");
     s.textContent =
